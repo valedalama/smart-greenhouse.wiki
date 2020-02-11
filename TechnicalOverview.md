@@ -5,18 +5,18 @@ Beyond this, two other aspects under investigation are:
 2. Remote Control: answers the question: What are those operations that might be better controlled by machine algorithms than human labor, in order to mitigate risk of error and/or free up humans for more appropriate work.  Some functions we are thinking to automate are: controlling irrigation, ventilation, light, etc... But always with the benefit of human oversight.
 
 What we mean by SMARTech:
-    - S= data/tech-Sovereignty
-        - can decide what to do with data
-        - no tech lock-in
-    - M= userMaintainable
-        - routine procedures for operating the system and maintaining its flow of data are intuitive and minimally onerous to perform
-        - when problems arise: user can generally intervene to fix it
-    - A= Agile development
-        - affirmative action for open-source
-        - also values agile working relationships, even with closed source developers
-        - antipattern: a black-box solution from an inaccessible/ unresponsive developer
-    - R= Regenerative impact on affected ecosystems
-        - Ecological: conserves natural resources
-        - SocioEconomic
-          - creates opportunity for ALL those involved
-          - antipattern: enslaves users and/or exploits developers, etc.
+- S= data/tech-Sovereignty:
+  - users can decide what to do with own data
+  - no tech lock-in
+- M= userMaintainable:
+  - routine procedures for operating the system and maintaining its flow of data are intuitive and minimally onerous to perform
+  - when problems arise: user can generally intervene to fix it
+- A= Agile development:
+  - affirmative action for open-source
+  - also values agile working relationships, even with closed source developers
+  - antipattern: a black-box solution from an inaccessible/ unresponsive developer
+- R= Regenerative impact on affected ecosystems:
+  - Ecological: conserves natural resources
+  - SocioEconomic:
+    - creates opportunity for ALL those involved
+    - antipattern: enslaves users and/or exploits developers, etc.
