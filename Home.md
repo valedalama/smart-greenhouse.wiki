@@ -1,4 +1,5 @@
 Welcome to the smart-greenhouse wiki!
 
-## Roadmap:
-- To start:  see [[HowTo]]
+## Topic Trails:
+- Doc Links: Original [[DesignBrief]] outline, [[TechnicalOverview]]
+- Meta:  wiki [[HowTo]]
