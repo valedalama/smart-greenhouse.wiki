@@ -4,7 +4,7 @@ Beyond this, two other aspects under investigation are:
 1. Data Processing: answers the question: What do we do with the dataflow that our Remote Sensing system is generating? The remote sensing system we have on polytunnel presently logs its data at 2h20m intervals to [this page in our farmOS instance](https://vdl.farmos.net/farm/sensor/quahog1) (login: guest :: guest1 to view), and it is possible to integrate data from any number of sensors here.
 2. Remote Control: answers the question: What are those operations that might be better controlled by machine algorithms than human labor, in order to mitigate risk of error and/or free up humans for more appropriate work.  Some functions we are thinking to automate are: controlling irrigation, ventilation, light, etc... But always with the benefit of human oversight.
 
-What we mean by SMARTech:
+NB: What we mean by SMARTech:  not necessarily the most high-tech, big-data crunching, machine-learning driven, maximally roboticized "solution" under the sun;  in fact such a thing (if it existed) would be categorically ruled out.  Instead, the values we hold most important are:
 - S= data/tech-Sovereignty:
   - users can decide what to do with own data
   - no tech lock-in
