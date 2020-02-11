@@ -1,0 +1,1 @@
+This part -the SMART aspect of our project- is very much in a flux, but the closest thing we have to a tech spec right now is [this Google doc](https://docs.google.com/document/d/1FrHuF05QnRLHHbyaSqAhwp4s-UR_cbKj81Xoq4ZPPv0/edit?pli=1) outlined by Don Blair of EdgeCollective.
