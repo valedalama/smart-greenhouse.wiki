@@ -1,0 +1,81 @@
+- Project: the Smart Greenhouse
+  a productive system, made more efficient AND effective via remote sensing & control
+    - E3 Design Goals
+        - Efficiency: to reduce consumption of scarce of resources (Earth Care)
+          by recycling them, and favoring renewable resources
+            - energy: solar power, mostly passive, thru controlled solar gain (variable shade) and ventillation
+            - water: JIT (Just In Time, just enough) delivery, recycling after use
+            - nutrients: controlled delivery thru smart fertiRega
+            - human "bandwidth" : automating functions that don't require human attention/ thought, in order to
+                - mitigate risk of human error
+                - free-up time for people to do tasks requiring human sensibility/ intelligence
+        - Effectiveness:  to maximize human well-being (People Care)
+            - selective breeding for Continual Quality Improvement (vegetative vigor, disease resistance, nutritional density)
+            - CQI in development of natural fertilizers (e.g. Effective Microorganisms)
+            - develop citizen science platform, to engage more users more deeply
+        - Ethical technologies: (Fair Share / Future Care)
+            - open-source technology: hardware and software, no secrets
+            - data transparency: provenance of food and all inputs
+            - affirmative action for most-local sources of technology and inputs
+    - Scope-Setting
+        - Long-Term: Seed Self-Sufficiency: We save all we need
+            - assumption: we will develop uniquely beneficial strains
+        - Mid-Term: Seedling Self-Sufficiency: We germinate all we need
+            - assumption: we can achieve better quality transplants
+        - Short-Term: next steps
+            - take down polytunnel
+            - build shade-tunnel extension
+            - build the new greenhouse
+    - Sensors
+        - automated: continuous dataflow to user dashboard, of...
+            - ambient temperature, humidity, CO2, Light levels
+            - soil moisture, temperature, fertility (conductivity)
+                - issue: many different soils (need bellwether samples)
+            - irrigation system: flow meter(s -different zones?)
+            - visual: via fixed cameras (for photo/ video vigilance)
+        - human complement: 
+            - daily: 
+                - check to confirm systems working as they should
+                    - Q: do sensor readings correspond to our 5 senses?
+                - correct any deficiencies
+                    - ensure sufficiency of supplies, inputs (e.g. fertilizer)
+                - qualitative observations (including photos, comments) of plants
+                    - with particular attention to things sensors can't monitor (e.g. individual leaves)
+            - periodic
+                - seedings: including species/ variety, number, provenance
+                - transplantings:  spec/var numbers (& failure rate), destination
+    - Controls
+        - manual: 
+            - daily: hosepipe irrigation/fertigation, open doors at either end
+            - seasonally: put-up/ take-down shade cloth
+        - automated
+            - intervention points
+                - turn irrigation/fertigation on/off
+                - open/close roof vents (via sensors)
+            - algorithms
+                - timers
+                - triggers & stored procedures (if/then/else logic)
+            - alarms: triggered in case of exceptions, to
+                - water pressure/ flow out of bounds
+                - temperature out of bounds
+                - etc.
+    - Software Interfaces
+        - Operator
+            - Farm Manager: Dashboard for back-office functions
+            - Field Worker: Mobile App(s) via PWA
+        - Clients
+            - Certification Authority
+            - Customers
+            - Technology Partners
+        - Developer Interface
+            - GitHub
+    - Hardware Design & Purchasing
+        - Design: Open-Sourced design docs, oriented to output in form of:
+            - Electronics: PCB-based solutions generated from standard-format LayoutFile that one can print on any PCB mill (commercial or DIY)
+            - Mechanicals: Stuff you can build for yourself, from universally-available commodities
+        - Purchasing
+            - affirmative action for most local sources...
+            - ... but we also value partner relationships built on reliable delivery of quality product, within the framework of...
+            - ... cost and time constraints to make the project viable
+    - Installation/ Configuration/ Customisation & Training
+        - THE opportunity for designers of solutions to make some $ ?
