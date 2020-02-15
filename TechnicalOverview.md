@@ -1,3 +1,27 @@
+- Parts List
+    - Gateway:
+        - Processor: [RAK7243 Gateway Pro LoRa Gateway PoC Raspberry Pi 3B+, RAK2245 HAT - EU 433MHz](https://www.ebay.co.uk/itm/223649512808) from eBay.UK
+        - Antenna: [RAKwireless Antena Lora de Fibra de Vidrio (433 MHz/470 MHz/868 MHz/915 MHz/923 MHz), 5](https://www.amazon.es/RAKwireless-Antena-Lora-Fibra-Vidrio/dp/B07NKC44YZ/ref=sr_1_17?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=433+lora&qid=1581785222&s=industrial&sr=1-17) from amazon.es
+        - cable (dean has, will check sex)
+            - also: [cable connectors](https://www.amazon.es/Tangxi-Conector-Adaptador-coaxial-Hembra/dp/B07T3KC3HH/ref=sr_1_13?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=n+sma+f+cable&qid=1581787803&s=industrial&sr=1-13), male and female, kit
+    - Remote Node:
+        - Processor: [Adafruit Feather M0 RFM69 Packet Radio - 433MHz](https://www.amazon.es/Adafruit-Feather-RFM69-Packet-Radio/dp/B01HYLOVMK/ref=sr_1_fkmr1_1?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=adafruit+m0+lora+433&qid=1581785625&s=industrial&sr=8-1-fkmr1)
+        - Circuitry: Don to provide...
+            - Printable PCB design
+            - spec: Breadboard and Cables
+            - need to know dimensions for...
+        - Waterproof Housing: [transparent box](https://www.amazon.es/Caja-conexiones-impermeable-electronico-transparente/dp/B01GNVVPKS/ref=sr_1_28?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=caja+conexiones&qid=1581787996&sr=8-28)
+            - 158x90x60mm (right size for the above?)
+        - 2x [spring antenna](https://www.amazon.es/Baoblaze-433Mhz-Transmisor-Inal%C3%A1mbrico-Distancia/dp/B07HVYWP93/ref=sr_1_10?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=433+spring+antenna&qid=1581785888&sr=8-10)
+    - other (from local electrical supply shop
+        - antenna holder/ L-bracket mount
+        - nipples for the box/cable connections
+            - check sizes of cable
+        - power adapter for the remote node
+            - will be inside the box (to transform the 220v in)
+
+
+
 This part -the SMART aspect of our project- is very much in a flux, but the closest thing we have to a tech spec right now is [this Google doc](https://docs.google.com/document/d/1FrHuF05QnRLHHbyaSqAhwp4s-UR_cbKj81Xoq4ZPPv0/edit?pli=1) outlined by Don Blair of EdgeCollective, who maintains [a separate Github repo](https://github.com/edgecollective/valedalama) for software code and docs related to his part of this project, which essentially about Remote Sensing.
 
 Beyond this, two other aspects under investigation are:
