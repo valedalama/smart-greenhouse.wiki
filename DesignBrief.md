@@ -23,6 +23,7 @@
         - Mid-Term: Seedling Self-Sufficiency: We germinate all we need
             - assumption: we can achieve better quality transplants
         - Short-Term: next steps
+            - develop comprehensive specification of structure & systems
             - take down polytunnel
             - build shade-tunnel extension
             - build the new greenhouse
