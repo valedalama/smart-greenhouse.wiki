@@ -24,7 +24,8 @@
             - assumption: we can achieve better quality transplants
         - Short-Term: next steps
             - develop comprehensive specification of structure & systems
-            - procure materials as-needed to build
+            - procure materials needed for prototype/ testing
+            - procure materials as-needed for buildout
             - take down polytunnel
             - build shade-tunnel extension
             - build the new greenhouse
