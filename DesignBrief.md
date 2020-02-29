@@ -36,8 +36,8 @@
                 - issue: many different soils (need bellwether samples)
             - irrigation system: flow meter(s -different zones?)
             - visual: via fixed cameras (for photo/ video vigilance)
-        - human complement: 
-            - daily: 
+        - human complement:
+            - daily:
                 - check to confirm systems working as they should
                     - Q: do sensor readings correspond to our 5 senses?
                 - correct any deficiencies
