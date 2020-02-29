@@ -48,7 +48,7 @@
                 - seedings: including species/ variety, number, provenance
                 - transplantings:  spec/var numbers (& failure rate), destination
     - Controls
-        - manual: 
+        - manual:
             - daily: hosepipe irrigation/fertigation, open doors at either end
             - seasonally: put-up/ take-down shade cloth
         - automated
