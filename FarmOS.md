@@ -1,5 +1,7 @@
 FarmOS is a FOSS solution to the problem of Farm Record Keeping... And in the context of our SMARTgreenhouse project, it is to serve as the repository for all sensor data collected in context of this project.  What follows is being developed as a Blog Post submission for the FarmOS.org website.
 
+8<-----(snip)----->8
+
 ## Sense-Able Farming with farmOS
 
 **The Context**: Given that the farm is by its very nature a complex open system in a dynamic environment, it is essential for all operations under management to incorporate strong feedback loops into their decision-making processes.  As owner/operator of [a quite diversified farm operation](https://www.valedalama.net/en/), I have struggled for years with the challenge of how to do this in a systematic way, before concluding that what is really needed is an Operating System for our holistic farm enterprise -and moreover a *responsive* one (vs a stiff "black box" solution whose logic we could never fully understand, let alone control). Having concluded after some exploration of accessible options that farmOS appeared to fit this description best of all, at least on the face of it, the first step would be to see how well it could *listen* to what our operation had to say about itself, record those inputs, and give back answers to our questions on-demand, all in a minimally frictional way.
