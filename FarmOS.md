@@ -1,4 +1,4 @@
-FarmOS is a FOSS solution to the problem of Farm Record Keeping... And in the context of our SMARTgreenhouse project, it is to serve as the repository for all sensor data collected in context of this project.  What follows is being developed as a Blog Post submission for the FarmOS.org website.
+FarmOS is a FOSS solution to the problem of Farm Record Keeping, which -in the context of our SMARTgreenhouse project- is to serve as the repository for all sensor data collected in context of this project.  What follows is draft article for submission as a Blog Post on the FarmOS.org website, cross-posted here as something of relevance to this project, which could certainly benefit from your critical eye, if you would be so kind as to review it.  /w
 
 8<-----(snip)----->8
 
