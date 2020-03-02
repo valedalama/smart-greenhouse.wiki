@@ -24,13 +24,11 @@ So, as a handy supplement to our Remote Sensing apparatus, we use [FieldKit](htt
 
 ## Conclusions
 
-**Inconclusive**, in a word, yet **Promising** (ok that's two words :-).  Though I cannot yet say that we've got a production-ready solution to either of the aforementioned UseCases, we do have a solid proof-of-concept on both fronts, and a few questions for further research, i.e.:
+**Inconclusive**, in a word, yet **Promising** (ok that's two words :-).  Though I cannot yet say that we've got a production-ready solution to either of the aforementioned UseCases, we do have a solid proof-of-concept on both fronts, and a few questions for further research w/r/t each, i.e.:
 - Remote Sensing: As we will be needing a good few sensors, and quickly accumulating quite a pile of data thereby: can we efficiently & effectively digest these dataflows in such a way as to derive sufficient insight to make investment in same worthwhile?
-- FarmWorker Observations: Can FieldKit evolve in such a way as to be both agile AND perceptive enough that it will achieve adoption by our field workers?
-- General: assumptions
-  - One canonical source:  still a partial view (map, not territory); we still and always will have data squirrelled away in different niches, including (most importantly) people's heads.  That being said: farmOS should be the default best-place to look for insight not in your head nor immediately visible on ground.
-  - Accessible to all: the guest role is read-all, maximally open;  the FarmWorker role is interactive, within the scope appropriate to your roles on farm.
-  - Loaded!  needs filters, ability to pull _Question: is there granular scoping of permissions (via ACL (Access Control List) user/role definitions, or suchlike)?_
+- FarmWorker Observations: Can FieldKit evolve in such a way as to be both agile AND perceptive enough that it will achieve critical mass of adoption by our field workers?
 
-Those are the questions I will be working with my team to answer, the next little while.. And for you, farmOS users in *your* particular context, i would ask:
-- Can you relate to either or both of these UseCases? Have you another take on the overall concept of "Sense-Able Farming," and can you share experience/ ideas for using farmOS to enable it?
+Those are the questions I will be working with my team to answer, the next little while.. And for you, farmOS user in *your* particular context, i would ask:
+- _Can you relate to either or both of these UseCases? Have you another take on the overall concept of "Sense-Able Farming," and can you share experience/ ideas for using farmOS to enable it?_
+
+If so, then we'd love to hear from you; please join us in discussion of [this topic on the farmOS Discourse system](https://farmos.discourse.group/t/blogging-on-farmos-org/253/5)... And have a Sense-Able Day!  :-)
